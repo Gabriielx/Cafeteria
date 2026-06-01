@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parentela Casa de Pães | Brasília - Asa Sul</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-info">
+                    <span><i class="fas fa-map-marker-alt"></i> SHCLS 302, Bloco A, Loja 1/5 - Asa Sul, Brasília/DF</span>
+                    <span><i class="fas fa-phone"></i> (61) 99633-0101</span>
+                </div>
+                <div class="header-social">
+                    <a href="https://www.instagram.com/parentelapaes/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/paesparentela/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/5561996330101" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <h1>PARENTELA</h1>
+                    <span>Casa de Pães</span>
+                </div>
+                <nav id="nav">
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="active">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#promocoes">Promoções</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <button class="btn-login" onclick="openLogin()">
+                            <i class="fas fa-user"></i> Login
+                        </button>
+                        <button class="btn-cart" onclick="toggleCart()">
+                            <i class="fas fa-shopping-basket"></i>
+                            <span class="cart-count" id="cartCount">0</span>
+                        </button>
+                        <button class="menu-toggle" onclick="toggleMenu()">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-paw"></i> Pet Friendly
+                </div>
+                <h2>Bem-vindo à <span class="gold-text">Parentela</span></h2>
+                <p class="hero-subtitle">Casa de Pães Artesanais em Brasília</p>
+                <p class="hero-desc">Um pedacinho de Minas Gerais na Asa Sul. Pães de fermentação natural, brunch completo e um ambiente acolhedor que remete aos tradicionais casarões mineiros.</p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn-primary">Ver Cardápio</a>
+                    <a href="https://wa.me/5561996330101" target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- SOBRE SECTION -->
+        <section id="sobre" class="sobre">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nossa História</span>
+                    <h2>Tradição e Aconchego</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <p>A <strong>Parentela Casa de Pães</strong> nasceu do desejo de trazer para Brasília o verdadeiro sabor dos <strong>casarões mineiros</strong>. Localizada na Asa Sul, nossa padaria é um refúgio de aconchego onde a tradição encontra a inovação.</p>
+                        <p>Nossos <strong>pães de fermentação natural</strong> são preparados diariamente com ingredientes selecionados e muito amor. Aqui, cada detalhe foi pensado para criar uma experiência única — desde a decoração que remete aos antigos casarões de Minas até o aroma de café fresco que recebe nossos clientes.</p>
+                        <div class="sobre-features">
+                            <div class="feature">
+                                <i class="fas fa-bread-slice"></i>
+                                <h4>Pães Artesanais</h4>
+                                <p>Fermentação natural diária</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-paw"></i>
+                                <h4>Pet Friendly</h4>
+                                <p>Seu amigo é bem-vindo</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-home"></i>
+                                <h4>Ambiente Acolhedor</h4>
+                                <p>Estilo casarão mineiro</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sobre-imagem">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHN95t1-tihFjZVAZg2UzXSIHe2Wophfbrn5v3biQ4_NTd5REPmg3WhbyXZCUBrFC0lYDdWMwVoYsfMEe42WaxYmtds5oYZo-C71-IlAdDK3KZjvr-IGqHcO5yAYiCyo3Y65QsP=w289-h312-n-k-no" alt="Fachada da Parentela Casa de Pães">
+                        <div class="sobre-badge">
+                            <span>Desde</span>
+                            <strong>2022</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARDÁPIO SECTION -->
+        <section id="cardapio" class="cardapio">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nossas Delícias</span>
+                    <h2>Cardápio</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="cardapio-tabs">
+                    <button class="tab-btn active" onclick="filterCardapio('todos')">Todos</button>
+                    <button class="tab-btn" onclick="filterCardapio('pizzas')">Pizzas</button>
+                    <button class="tab-btn" onclick="filterCardapio('croissants')">Croissants</button>
+                    <button class="tab-btn" onclick="filterCardapio('paes')">Pães & Tostas</button>
+                    <button class="tab-btn" onclick="filterCardapio('doces')">Doces</button>
+                    <button class="tab-btn" onclick="filterCardapio('bebidas')">Bebidas</button>
+                </div>
+
+                <div class="cardapio-grid" id="cardapioGrid">
+                    <!-- PIZZAS -->
+                    <div class="cardapio-item" data-categoria="pizzas">
+                        <div class="item-img">
+                            <img src="https://www.scattidigusto.it/wp-content/uploads/2018/03/pizza-margherita-originale-Scatti-di-Gusto.jpg" alt="Pizza Margherita">
+                        </div>
+                        <div class="item-info">
+                            <h4>Pizza Margherita</h4>
+                            <p>Molho de tomate, mussarela de búfala, manjericão fresco e azeite extra virgem</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 38,90</span>
+                                <button class="btn-add" onclick="addToCart('Pizza Margherita', 38.90)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="pizzas">
+                        <div class="item-img">
+                            <img src="https://3.bp.blogspot.com/-Hpln4KqaxE4/UE9ntef97II/AAAAAAAAAy0/bipXiODlCCY/s400/Pizza+de+Calabresa.jpg" alt="Pizza Calabresa">
+                        </div>
+                        <div class="item-info">
+                            <h4>Pizza Calabresa</h4>
+                            <p>Molho de tomate, calabresa artesanal, cebola roxa e orégano</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 42,90</span>
+                                <button class="btn-add" onclick="addToCart('Pizza Calabresa', 42.90)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="pizzas">
+                        <div class="item-img">
+                            <img src="https://i.pinimg.com/originals/60/4f/96/604f96bc79c4cf27d375bd92fb2915fc.jpg" alt="Pizza Quatro Queijos">
+                        </div>
+                        <div class="item-info">
+                            <h4>Pizza Quatro Queijos</h4>
+                            <p>Mussarela, gorgonzola, parmesão e queijo minas artesanal</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 44,90</span>
+                                <button class="btn-add" onclick="addToCart('Pizza Quatro Queijos', 44.90)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CROISSANTS -->
+                    <div class="cardapio-item" data-categoria="croissants">
+                        <div class="item-img">
+                            <img src="https://www.sabornamesa.com.br/media/k2/items/cache/a111f23c16ea3f29e72a482eced3b5eb_L.jpg" alt="Croissant Clássico">
+                        </div>
+                        <div class="item-info">
+                            <h4>Croissant Clássico</h4>
+                            <p>Croissant folhado amanteigado, crocante por fora e macio por dentro</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 12,00</span>
+                                <button class="btn-add" onclick="addToCart('Croissant Clássico', 12.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="croissants">
+                        <div class="item-img">
+                            <img src="https://avisclients.digitalextension.fr/wp-content/uploads/2025/11/Croissant-avec-oeuf-bacon-et-cheddar.jpg" alt="Croissant com Ovos e Bacon">
+                        </div>
+                        <div class="item-info">
+                            <h4>Croissant com Ovos e Bacon</h4>
+                            <p>Croissant recheado com ovos mexidos e bacon crocante na chapa</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 22,00</span>
+                                <button class="btn-add" onclick="addToCart('Croissant com Ovos e Bacon', 22.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="croissants">
+                        <div class="item-img">
+                            <img src="https://s3.envato.com/files/350967867/DSC_9846.jpg" alt="Croissant com Guacamole">
+                        </div>
+                        <div class="item-info">
+                            <h4>Croissant com Guacamole</h4>
+                            <p>Croissant com guacamole fresco, tomate cereja e coentro</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 20,00</span>
+                                <button class="btn-add" onclick="addToCart('Croissant com Guacamole', 20.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÃES & TOSTAS -->
+                    <div class="cardapio-item" data-categoria="paes">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop" alt="Pão de Fermentação Natural">
+                        </div>
+                        <div class="item-info">
+                            <h4>Pão de Fermentação Natural</h4>
+                            <p>Pão artesanal com fermentação natural de 48h, crosta crocante e miolo aerado</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 18,00</span>
+                                <button class="btn-add" onclick="addToCart('Pão de Fermentação Natural', 18.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="paes">
+                        <div class="item-img">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.7LFlkRV62W7x_fJ8l1P4MgHaEO?r=0&cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tosta com Ovos Mexidos">
+                        </div>
+                        <div class="item-info">
+                            <h4>Tosta com Ovos Mexidos</h4>
+                            <p>Fatias de pão levain tostadas com ovos mexidos cremosos</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 19,00</span>
+                                <button class="btn-add" onclick="addToCart('Tosta com Ovos Mexidos', 19.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="paes">
+                        <div class="item-img">
+                            <img src="https://recetasparathermomix.com/wp-content/uploads/un-s-ndwich-de-desayuno-reci-n-hecho-en-freidora-d.jpg" alt="Tosta com Bacon">
+                        </div>
+                        <div class="item-info">
+                            <h4>Tosta com Bacon</h4>
+                            <p>Pão artesanal tostado com bacon crocante e manteiga</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 21,00</span>
+                                <button class="btn-add" onclick="addToCart('Tosta com Bacon', 21.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="paes">
+                        <div class="item-img">
+                            <img src="https://thumbs.dreamstime.com/b/manteiga-e-gel%C3%A9ia-de-amendoim-em-partes-de-p%C3%A3o-22811045.jpg" alt="Tosta com Manteiga e Geleia">
+                        </div>
+                        <div class="item-info">
+                            <h4>Tosta com Manteiga e Geleia</h4>
+                            <p>Pão levain tostado com manteiga artesanal e geleia caseira de frutas vermelhas</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 16,00</span>
+                                <button class="btn-add" onclick="addToCart('Tosta com Manteiga e Geleia', 16.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="paes">
+                        <div class="item-img">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.0a1_gdkleBg4XhYM5xbB0wHaE8?r=0&cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tosta com Guacamole">
+                        </div>
+                        <div class="item-info">
+                            <h4>Tosta com Guacamole</h4>
+                            <p>Pão artesanal tostado com guacamole fresco e pimenta dedo-de-moça</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 20,00</span>
+                                <button class="btn-add" onclick="addToCart('Tosta com Guacamole', 20.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DOCES -->
+                    <div class="cardapio-item" data-categoria="doces">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400&h=300&fit=crop" alt="Macarons">
+                        </div>
+                        <div class="item-info">
+                            <h4>Macarons (3 unidades)</h4>
+                            <p>Macarons franceses em sabores variados: pistache, chocolate e framboesa</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 15,00</span>
+                                <button class="btn-add" onclick="addToCart('Macarons (3 unidades)', 15.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="doces">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Bolo de Chocolate">
+                        </div>
+                        <div class="item-info">
+                            <h4>Bolo de Chocolate</h4>
+                            <p>Bolo de chocolate belga com cobertura de ganache e raspas de chocolate</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 14,00</span>
+                                <button class="btn-add" onclick="addToCart('Bolo de Chocolate', 14.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="doces">
+                        <div class="item-img">
+                            <img src="https://s2.glbimg.com/K8OwZ9N2sE5DJltr-CALvxFBXNw=/0x0:633x391/984x0/smart/filters:strip_icc()/s.glbimg.com/po/rc/media/2015/09/22/10_19_02_409_Pudim.png" alt="Pudim de Leite">
+                        </div>
+                        <div class="item-info">
+                            <h4>Pudim de Leite Condensado</h4>
+                            <p>Pudim tradicional de leite condensado com calda de caramelo</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 12,00</span>
+                                <button class="btn-add" onclick="addToCart('Pudim de Leite Condensado', 12.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BEBIDAS -->
+                    <div class="cardapio-item" data-categoria="bebidas">
+                        <div class="item-img">
+                            <img src="https://blog.eladecora.com.br/wp-content/uploads/2023/12/cafe2-1024x1024.png" alt="Café Coado">
+                        </div>
+                        <div class="item-info">
+                            <h4>Café Coado</h4>
+                            <p>Café especial coado na hora, grãos selecionados de Minas Gerais</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 8,00</span>
+                                <button class="btn-add" onclick="addToCart('Café Coado', 8.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="bebidas">
+                        <div class="item-img">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.S-Udpx5vaHEn9eSQT2P9ggHaE8?r=0&cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Suco de Laranja">
+                        </div>
+                        <div class="item-info">
+                            <h4>Suco de Laranja Natural</h4>
+                            <p>Suco de laranja espremido na hora, sem adição de açúcar</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 10,00</span>
+                                <button class="btn-add" onclick="addToCart('Suco de Laranja Natural', 10.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="bebidas">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&h=300&fit=crop" alt="Refrigerante">
+                        </div>
+                        <div class="item-info">
+                            <h4>Refrigerante Lata</h4>
+                            <p>Coca-Cola, Guaraná Antarctica, Sprite ou Fanta (350ml)</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 7,00</span>
+                                <button class="btn-add" onclick="addToCart('Refrigerante Lata', 7.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cardapio-item" data-categoria="bebidas">
+                        <div class="item-img">
+                            <img src="https://www.tupi.fm/wp-content/uploads/2024/09/agua-com-gas_1727710379029-1024x576.jpg" alt="Água com Gás">
+                        </div>
+                        <div class="item-info">
+                            <h4>Água com Gás</h4>
+                            <p>Água mineral com gás (500ml)</p>
+                            <div class="item-footer">
+                                <span class="preco">R$ 5,00</span>
+                                <button class="btn-add" onclick="addToCart('Água com Gás', 5.00)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMOÇÕES SECTION -->
+        <section id="promocoes" class="promocoes">
+            <div class="container">
+                <div class="section-header light">
+                    <span class="section-tag">Mais Vendido</span>
+                    <h2>Promoção do Mês</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="promo-destaque">
+                    <div class="promo-badge">MAIS COMPRADO</div>
+                    <div class="promo-content">
+                        <div class="promo-imagem">
+                            <img src="IMG/promoção.jpg" alt="Brunch Completo Parentela">
+                        </div>
+                        <div class="promo-info">
+                            <h3>Brunch Completo</h3>
+                            <p class="promo-desc">A experiência completa da Parentela em uma única refeição. Perfeito para começar o dia com muito sabor e aconchego.</p>
+                            <ul class="promo-itens">
+                                <li><i class="fas fa-check"></i> 2 Croissants folhados amanteigados</li>
+                                <li><i class="fas fa-check"></i> 1 Suco de Laranja Natural (300ml)</li>
+                                <li><i class="fas fa-check"></i> 1 Salada de Frutas Frescas</li>
+                                <li><i class="fas fa-check"></i> Ovos Mexidos Cremosos</li>
+                                <li><i class="fas fa-check"></i> Bacon Crocante na Chapa</li>
+                                <li><i class="fas fa-check"></i> Guacamole Fresco</li>
+                                <li><i class="fas fa-check"></i> Pães de Fermentação Natural</li>
+                                <li><i class="fas fa-check"></i> Café Coado Especial</li>
+                                <li><i class="fas fa-check"></i> Manteiga Artesanal e Geleia Caseira</li>
+                            </ul>
+                            <div class="promo-preco">
+                                <span class="preco-antigo">R$ 109,90</span>
+                                <span class="preco-atual">R$ 89,90</span>
+                            </div>
+                            <button class="btn-promo" onclick="addToCart('Brunch Completo', 89.90)">
+                                <i class="fas fa-shopping-basket"></i> Adicionar ao Carrinho
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA SECTION -->
+        <section id="galeria" class="galeria">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nosso Espaço</span>
+                    <h2>Galeria</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item large">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHN95t1-tihFjZVAZg2UzXSIHe2Wophfbrn5v3biQ4_NTd5REPmg3WhbyXZCUBrFC0lYDdWMwVoYsfMEe42WaxYmtds5oYZo-C71-IlAdDK3KZjvr-IGqHcO5yAYiCyo3Y65QsP=w289-h312-n-k-no" alt="Fachada da Parentela Casa de Pães" alt="Fachada Parentela">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Fachada Azul e Vermelha</span>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/0a/1b/88/caption.jpg?w=900&h=-1&s=1" alt="Brunch na mesa">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Brunch Completo</span>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop" alt="Pães Artesanais">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Pães de Fermentação Natural</span>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="https://www.sabornamesa.com.br/media/k2/items/cache/a111f23c16ea3f29e72a482eced3b5eb_L.jpg" alt="Croissants">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Croissants Folhados</span>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop" alt="Bolos">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Bolos Artesanais</span>
+                        </div>
+                    </div>
+                    <div class="galeria-item large">
+                        <img src="https://blog.eladecora.com.br/wp-content/uploads/2023/12/cafe2-1024x1024.png" alt="Café Coado">
+                        <div class="galeria-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Café Coado Especial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO SECTION -->
+        <section id="contato" class="contato">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Visite-nos</span>
+                    <h2>Contato</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="contato-grid">
+                    <div class="contato-info">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Endereço</h4>
+                            <p>SHCLS 302, Bloco A, Loja 1/5<br>Rua das Farmácias - Asa Sul<br>Brasília/DF</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Horário de Funcionamento</h4>
+                            <p><strong>Segunda a Sábado:</strong> 6h30 às 22h<br><strong>Domingo:</strong> 7h às 20h</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-phone"></i>
+                            <h4>Telefone</h4>
+                            <p>(61) 99633-0101</p>
+                            <a href="https://wa.me/5561996330101" target="_blank" class="btn-whatsapp-mini">
+                                <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
+                            </a>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-paw"></i>
+                            <h4>Pet Friendly</h4>
+                            <p>Seu pet é super bem-vindo! Temos área externa preparada para receber nossos amigos de quatro patas.</p>
+                        </div>
+                    </div>
+                    <div class="contato-mapa">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d959.7606453859655!2d-47.89070278668348!3d-15.801708590596354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3b1090f3e0d7%3A0x4894df866ed6f797!2sParentela!5e0!3m2!1spt-BR!2sus!4v1780336981372!5m2!1spt-BR!2sus"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h3>PARENTELA</h3>
+                        <span>Casa de Pães</span>
+                        <p>Tradição mineira no coração de Brasília. Pães artesanais, brunch completo e um ambiente acolhedor para toda a família.</p>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/parentelapaes/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/paesparentela/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://wa.me/5561996330101" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Links Rápidos</h4>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#cardapio">Cardápio</a></li>
+                            <li><a href="#promocoes">Promoções</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Cardápio</h4>
+                        <ul>
+                            <li><a href="#cardapio">Pizzas</a></li>
+                            <li><a href="#cardapio">Croissants</a></li>
+                            <li><a href="#cardapio">Pães Artesanais</a></li>
+                            <li><a href="#cardapio">Doces</a></li>
+                            <li><a href="#cardapio">Bebidas</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Receba nossas novidades e promoções exclusivas.</p>
+                        <form onsubmit="event.preventDefault(); alert('Obrigado por se inscrever!');">
+                            <input type="email" placeholder="Seu e-mail" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Parentela Casa de Pães. Todos os direitos reservados.</p>
+                <p class="footer-credit">Desenvolvido pelo Gabriel Olivier do Amaral</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CARRINHO SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-basket"></i> Seu Pedido</h3>
+            <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Seu carrinho está vazio</p>
+                <span>Adicione itens do cardápio</span>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button class="btn-finalizar" onclick="finalizarPedido()">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginOverlay" onclick="closeLogin()"></div>
+    <div class="modal" id="loginModal">
+        <div class="modal-header">
+            <h3><i class="fas fa-user"></i> Login</h3>
+            <button class="modal-close" onclick="closeLogin()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="modal-body">
+            <form onsubmit="event.preventDefault(); handleLogin();">
+                <div class="form-group">
+                    <label for="loginEmail">E-mail</label>
+                    <input type="email" id="loginEmail" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginSenha">Senha</label>
+                    <input type="password" id="loginSenha" placeholder="Sua senha" required>
+                </div>
+                <button type="submit" class="btn-submit">Entrar</button>
+                <p class="form-link">Não tem conta? <a href="#" onclick="alert('Funcionalidade em desenvolvimento!')">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/5561996330101" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
