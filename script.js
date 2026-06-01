@@ -180,7 +180,7 @@ function finalizarPedido() {
     message += 'Obrigado pela preferência! 🙏';
 
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/5561996330101?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/5561999999999?text=${encodedMessage}`;
 
     window.open(whatsappUrl, '_blank');
 }
